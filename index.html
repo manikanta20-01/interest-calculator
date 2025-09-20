@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Interest Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <h1>💰 Interest Calculator</h1>
+      <form id="calcForm">
+        <label>Principal Amount (₹):</label>
+        <input type="number" id="principal" placeholder="Enter principal" required>
+
+        <label>Rate of Interest (% per year):</label>
+        <input type="number" id="rate" placeholder="Enter rate" required>
+
+        <label>Start Date:</label>
+        <input type="date" id="start_date" required>
+
+        <label>End Date:</label>
+        <input type="date" id="end_date" required>
+
+        <!-- Fixed checkbox alignment -->
+        <div class="check-label">
+          <input type="checkbox" id="compound">
+          <span>Use Compound Interest</span>
+        </div>
+
+        <button type="submit">Calculate</button>
+      </form>
+
+      <!-- Scrollable result box -->
+      <div id="result"></div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
